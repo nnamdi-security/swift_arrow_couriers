@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated on first run — contains hashed staff credentials.
+# Nobody should ever need to pull someone else's staff.json;
+# it's regenerated automatically the first time main.py runs.
+data/staff.json
